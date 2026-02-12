@@ -1,0 +1,43 @@
+[
+  { "nome": "Teclado Mecânico RGB", "categoria": "teclados", "preco": 350 },
+  { "nome": "Teclado Semi Mecânico", "categoria": "teclados", "preco": 280 },
+  { "nome": "Teclado Gamer Compacto", "categoria": "teclados", "preco": 300 },
+  { "nome": "Teclado ABNT2", "categoria": "teclados", "preco": 200 },
+  { "nome": "Teclado Wireless", "categoria": "teclados", "preco": 260 },
+  { "nome": "Teclado Low Profile", "categoria": "teclados", "preco": 320 },
+
+  { "nome": "Mouse Gamer 16000 DPI", "categoria": "mouses", "preco": 220 },
+  { "nome": "Mouse RGB", "categoria": "mouses", "preco": 180 },
+  { "nome": "Mouse Wireless", "categoria": "mouses", "preco": 240 },
+  { "nome": "Mouse Ergonômico", "categoria": "mouses", "preco": 210 },
+  { "nome": "Mouse FPS", "categoria": "mouses", "preco": 260 },
+  { "nome": "Mouse Ultralight", "categoria": "mouses", "preco": 300 },
+
+  { "nome": "Controle Xbox Series", "categoria": "controles", "preco": 400 },
+  { "nome": "Controle PlayStation", "categoria": "controles", "preco": 420 },
+  { "nome": "Controle Wireless PC", "categoria": "controles", "preco": 250 },
+  { "nome": "Controle USB Genérico", "categoria": "controles", "preco": 150 },
+  { "nome": "Controle Bluetooth", "categoria": "controles", "preco": 230 },
+  { "nome": "Controle Arcade", "categoria": "controles", "preco": 380 },
+
+  { "nome": "Pendrive 16GB", "categoria": "pendrives", "preco": 40 },
+  { "nome": "Pendrive 32GB", "categoria": "pendrives", "preco": 55 },
+  { "nome": "Pendrive 64GB", "categoria": "pendrives", "preco": 70 },
+  { "nome": "Pendrive 128GB", "categoria": "pendrives", "preco": 110 },
+  { "nome": "Pendrive USB 3.0", "categoria": "pendrives", "preco": 90 },
+  { "nome": "Pendrive Metal", "categoria": "pendrives", "preco": 85 },
+
+  { "nome": "Mousepad Pequeno", "categoria": "mousepads", "preco": 40 },
+  { "nome": "Mousepad Médio", "categoria": "mousepads", "preco": 60 },
+  { "nome": "Mousepad Grande", "categoria": "mousepads", "preco": 90 },
+  { "nome": "Mousepad XL", "categoria": "mousepads", "preco": 120 },
+  { "nome": "Mousepad Speed", "categoria": "mousepads", "preco": 100 },
+  { "nome": "Mousepad Control", "categoria": "mousepads", "preco": 95 },
+
+  { "nome": "Headset Gamer Estéreo", "categoria": "headsets", "preco": 200 },
+  { "nome": "Headset Gamer RGB", "categoria": "headsets", "preco": 260 },
+  { "nome": "Headset Wireless", "categoria": "headsets", "preco": 320 },
+  { "nome": "Headset com Microfone", "categoria": "headsets", "preco": 240 },
+  { "nome": "Headset Surround 7.1", "categoria": "headsets", "preco": 380 },
+  { "nome": "Headset Compacto", "categoria": "headsets", "preco": 180 }
+]

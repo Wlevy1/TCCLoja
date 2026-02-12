@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Periferct</title>
+    <link rel="stylesheet" href="./css/style.css">
+
+    <!-- imagem do topo-->
+    <link rel="shortcut icon" href="./assets/arrow_selector_tool_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png" type="image/x-icon">
+
+    <!-- os links dos emojizinhos -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=shopping_cart" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=person" />
+</head>
+
+<!-- login por fora -->
+<div id="modal-login" class="modal">
+    <div class="modal-conteudo">
+        <h2>Login / Registro</h2>
+        <input id="usuario" placeholder="Usuário">
+        <input id="senha" type="password" placeholder="Senha">
+        <button onclick="registrar()">Registrar</button>
+        <button onclick="login()">Entrar</button>
+    </div>
+</div>
+
+<body>
+    
+    <header>
+        <p>TCC Wellington Levy João Dias</p>
+        <h1>SUA LOJA DE PERIFÉRICOS</h1>
+        <button id="btn-login" class="btn-login"><span class="material-symbols-outlined">person</span>Login / Registrar</button>
+    </header>
+
+    <nav>
+        <button onclick="filtrar('todos')">Todos</button>
+        <button onclick="filtrar('controles')">Controles</button>
+        <button onclick="filtrar('teclados')">Teclados</button>
+        <button onclick="filtrar('mouses')">Mouses</button>
+        <button onclick="filtrar('pendrives')">Pendrives</button>
+        <button onclick="filtrar('mousepads')">Mousepads</button>
+        <button onclick="filtrar('headsets')">Headsets</button>
+    </nav>
+
+    <main id="produtos" class="produtos"></main>
+
+    <div id="painel-login" class="painel">
+        <button class="fechar" onclick="fecharPainel()">x</button>
+        <h2>Compras Restritas!!!</h2>
+        <p>Para comprar este produto, é necessário fazer login.</p>
+    </div>
+    <script src="./scripts/script.js"></script>
+</body>
+</html>
